@@ -4,6 +4,8 @@ import pytest
 from selenium.webdriver.common.by import By
 
 
+# Добавить в свои проекты Selenium максимально полную поддержку возможностей pytest и
+# allure.
 @allure.epic("Страница c данными")
 @allure.feature("Ввод данных")
 class TestTextBox:
