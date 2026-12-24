@@ -1,9 +1,6 @@
 import time
-import logging
 import allure
 
-logger = logging.getLogger(__name__)
-logger.setLevel(logging.INFO)
 
 
 @allure.epic("Главная страница интернет-магазина")
